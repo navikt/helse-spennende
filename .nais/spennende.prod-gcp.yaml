@@ -5,6 +5,9 @@ spec:
   gcp:
     sqlInstances:
       - type: POSTGRES_17
+        maintenance:
+          day: 1
+          hour: 3 # UTC: kl. 04 norsk vintertid, kl. 05 sommertid
         name: spennende
         diskAutoresize: true
         diskSize: 10
